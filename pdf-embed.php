@@ -3,7 +3,7 @@
  * Plugin Name: Pdf Embed
  * Plugin URI:  https://formello.net/
  * Description: PDF embedded with official Adobe API.
- * Version:     0.3.7
+ * Version:     0.3.8
  * Author:      Formello
  * Author URI:  https://formello.net
  * License:     GPL2
@@ -22,7 +22,7 @@
  */
 function pdf_embed_block_init() {
 	register_block_type_from_metadata(
-		__DIR__,
+		__DIR__ . '/build'
 	);
 	$args = array(
 		'type' => 'string',
@@ -38,15 +38,6 @@ add_action( 'init', 'pdf_embed_block_init' );
  * Register settings
  */
 function pdf_embed_setting() {
-	wp_add_inline_script(
-		'tropicalista-pdfembed-editor-script',
-		'const pdf_embed = ' . wp_json_encode(
-			array(
-				'apiKey' => get_option( 'pdf_embed_api_key', '' ),
-			)
-		),
-		'before'
-	);
 	wp_add_inline_script(
 		'tropicalista-pdfembed-view-script',
 		'const pdf_embed = ' . wp_json_encode(
@@ -71,5 +62,4 @@ function pdf_embed_render( $block_content, $block ) {
 	}
 	return $block_content;
 }
-
 add_filter( 'render_block', 'pdf_embed_render', 10, 2 );
