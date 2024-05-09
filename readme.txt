@@ -2,7 +2,7 @@
 Contributors:      tropicalista
 Tags:              pdf embedder, embed pdf, pdf embed api, pdf block, block
 Tested up to:      6.5
-Stable tag:        0.4.1
+Stable tag:        0.4.2
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires at least: 5.6.0
@@ -14,7 +14,7 @@ PDF embedder with official Adobe Embed API.
 
 A simple, responsive and 100% free Gutenberg Block to display PDF on your website using the official [Adobe PDF Embed API](https://www.adobe.io/apis/documentcloud/dcsdk/pdf-embed.html).
 
-[vimeo https://vimeo.com/827868503]
+[youtube https://youtu.be/mcKJXWmyre4?si=XlU45a0dhiFESriH]
 
 == Features ==
 - Embed or inline PDF
@@ -60,6 +60,9 @@ e.g.
 Yes you will need a free [Adobe PDF Embed API](https://developer.adobe.com/document-services/apis/pdf-embed/).
 
 == Changelog ==
+
+= 0.4.2 =
+* Small fix
 
 = 0.4.1 =
 * Added help messages
